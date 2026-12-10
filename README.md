@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Netflix is a streaming entertainment service operating one of the world's largest content delivery networks. While Netflix does not publish a general public consumer API, it operates partner programs including Open Connect for ISP CDN integration and device certification programs for manufacturers embedding the Netflix application.
+Netflix is a global streaming entertainment service that delivers movies, series, documentaries and games to over half a billion subscribers in more than 190 countries. The company operates a massive content delivery network and offers partner programs such as Open Connect for ISP CDN integration and device certification for manufacturers embedding the Netflix application. Its corporate site highlights its innovation, culture, leadership, history and future vision, emphasizing its role in entertaining the world.
 
 **Areas:** CDN · Content Delivery · Device Certification · Entertainment · Media · Netflix · Open Connect · Streaming · Fortune 500
 
@@ -79,12 +79,6 @@ Everything profiled for Netflix is published on APIs.io rather than in this repo
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
-
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/netflix/](https://apis.io/graphqls/netflix/netflix-graphql/)
 
 #### Security (2)
 
@@ -116,20 +110,24 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.netflix.com)
+- [Documentation](https://help.netflix.com/)
+- [Support](https://help.netflix.com/en)
+- [Security](https://hackerone.com/netflix)
+- [Privacy policy](https://help.netflix.com/en/legal/privacy)
 - [GitHub](https://github.com/Netflix)
 
 ## API Evangelist rating
 
-**Kin Score 9.2** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 10.4** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 9.5 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
 **Agent readiness 0.6** — human-only
 
@@ -154,6 +152,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
 
