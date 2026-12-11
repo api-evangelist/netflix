@@ -80,10 +80,17 @@ Everything profiled for Netflix is published on APIs.io rather than in this repo
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (2)
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Netflix Webhooks](https://apis.io/asyncapis/netflix/netflix-webhooks/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Netflix Authentication](https://apis.io/security/netflix/netflix-authentication/)
 - [Netflix Domain Security](https://apis.io/security/netflix/netflix-domain-security/)
 - [Netflix Vulnerability Disclosure](https://apis.io/security/netflix/netflix-vulnerability-disclosure/)
 
@@ -111,6 +118,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.netflix.com)
 - [Documentation](https://help.netflix.com/)
+- [Getting started](https://docs.hackerone.com/en/articles/8509950-response-program-setup)
 - [Support](https://help.netflix.com/en)
 - [Security](https://hackerone.com/netflix)
 - [Privacy policy](https://help.netflix.com/en/legal/privacy)
